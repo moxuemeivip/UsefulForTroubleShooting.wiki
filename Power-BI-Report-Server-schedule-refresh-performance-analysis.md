@@ -1,0 +1,1 @@
+关于schedule refresh排查工具的文档功能参考:
